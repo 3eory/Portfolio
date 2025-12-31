@@ -27,13 +27,13 @@ An interactive 2D platformer portfolio website showcasing my resume and professi
 
 ## 🎮 Controls
 
-| Action | Keys |
-|--------|------|
-| Move Left | `←` or `A` |
-| Move Right | `→` or `D` |
-| Jump | `Space` or `W` or `↑` |
-| Enter Door | `E` or `Enter` (when nearby) |
-| Close Modal | `Escape` or click outside |
+| Action      | Keys                         |
+| ----------- | ---------------------------- |
+| Move Left   | `←` or `A`                   |
+| Move Right  | `→` or `D`                   |
+| Jump        | `Space` or `W` or `↑`        |
+| Enter Door  | `E` or `Enter` (when nearby) |
+| Close Modal | `Escape` or click outside    |
 
 ## 🚀 Getting Started
 
@@ -71,6 +71,7 @@ The built files will be in the `dist` folder.
 ### Option 1: Manual Deployment
 
 1. Build the project:
+
    ```bash
    npm run build
    ```
@@ -85,6 +86,7 @@ The built files will be in the `dist` folder.
 ### Option 2: GitHub Actions (Recommended)
 
 1. Create `.github/workflows/deploy.yml`:
+
    ```yaml
    name: Deploy to GitHub Pages
 
@@ -131,6 +133,7 @@ The built files will be in the `dist` folder.
 If you want to use a custom domain:
 
 1. Create a `public/CNAME` file with your domain:
+
    ```
    yourdomain.com
    ```
@@ -146,6 +149,7 @@ Edit `src/data/resumeData.ts` to update your personal information, skills, exper
 ### Changing Colors
 
 The color scheme is defined in `src/index.css` with CSS variables:
+
 - `--accent-gold`: Golden accent color
 - `--accent-cyan`: Cyan accent for skills
 - `--accent-purple`: Purple for modal styling
@@ -170,9 +174,10 @@ MIT License - feel free to use this as inspiration for your own portfolio!
 ## 👤 Author
 
 **Billy Gold**
+
 - Email: BillyGold1703@gmail.com
 - LinkedIn: [linkedin.com/in/Billy-Goldd](https://linkedin.com/in/Billy-Goldd/)
 
 ---
 
-*Built with ❤️ and a lot of pixel art inspiration*
+_Built with ❤️ and a lot of pixel art inspiration_

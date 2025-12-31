@@ -81,7 +81,7 @@ export const platforms: Platform[] = [
   // Right - Activities
   {
     id: 'plat-activities',
-    x: 1120,
+    x: 1000,
     y: 220,
     width: 200,
     height: 24,
@@ -221,7 +221,7 @@ export const doors: Door[] = [
   // Right - Activities
   {
     id: 'door-activities',
-    x: 1188,
+    x: 1068,
     y: 220 - 96,
     width: 64,
     height: 96,

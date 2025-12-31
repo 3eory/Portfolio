@@ -1,0 +1,196 @@
+.player {
+  position: absolute;
+  width: 48px;
+  height: 64px;
+  z-index: 500;
+  transition: transform 0.05s linear;
+  pointer-events: none;
+}
+
+.player-sprite {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+
+/* Head */
+.player-head {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 24px;
+  background: #ffdbac;
+  border-radius: 4px 4px 2px 2px;
+  box-shadow: 
+    inset -4px 0 0 #e5c298,
+    0 2px 0 #d4a574;
+}
+
+.player-hair {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  height: 10px;
+  background: #4a3728;
+  border-radius: 4px 4px 0 0;
+  box-shadow: 
+    inset -4px 0 0 #3a2818,
+    2px 0 0 #3a2818;
+}
+
+.player-face {
+  position: absolute;
+  top: 8px;
+  left: 4px;
+  right: 4px;
+  height: 14px;
+}
+
+.player-eyes {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 2px;
+}
+
+.player-eye {
+  width: 6px;
+  height: 6px;
+  background: #2d1b12;
+  border-radius: 50%;
+  position: relative;
+}
+
+.player-eye::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  top: 1px;
+  left: 1px;
+}
+
+.player-mouth {
+  width: 8px;
+  height: 3px;
+  background: #c4766f;
+  margin: 4px auto 0;
+  border-radius: 0 0 4px 4px;
+}
+
+/* Body */
+.player-body {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 22px;
+}
+
+.player-shirt {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #e63946 0%, #c62836 100%);
+  border-radius: 2px;
+  box-shadow: 
+    inset -4px 0 0 #a61d2a,
+    0 2px 0 #8b1520;
+}
+
+/* Arms */
+.player-arm {
+  position: absolute;
+  top: 26px;
+  width: 8px;
+  height: 18px;
+  background: #ffdbac;
+  border-radius: 2px;
+  box-shadow: inset -2px 0 0 #e5c298;
+}
+
+.player-arm.left {
+  left: 2px;
+}
+
+.player-arm.right {
+  right: 2px;
+}
+
+/* Legs */
+.player-legs {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 18px;
+  display: flex;
+  gap: 4px;
+}
+
+.player-leg {
+  width: 10px;
+  height: 100%;
+  background: #2d4a8c;
+  border-radius: 0 0 2px 2px;
+  box-shadow: 
+    inset -2px 0 0 #1d3a6c,
+    0 2px 0 #4a3728;
+}
+
+/* Walking Animation */
+.player.walking .player-arm.left {
+  animation: armSwingLeft 0.3s ease-in-out infinite alternate;
+}
+
+.player.walking .player-arm.right {
+  animation: armSwingRight 0.3s ease-in-out infinite alternate;
+}
+
+.player.walking .player-leg.left {
+  animation: legSwingLeft 0.3s ease-in-out infinite alternate;
+}
+
+.player.walking .player-leg.right {
+  animation: legSwingRight 0.3s ease-in-out infinite alternate;
+}
+
+@keyframes armSwingLeft {
+  0% { transform: rotate(-15deg); }
+  100% { transform: rotate(15deg); }
+}
+
+@keyframes armSwingRight {
+  0% { transform: rotate(15deg); }
+  100% { transform: rotate(-15deg); }
+}
+
+@keyframes legSwingLeft {
+  0% { transform: skewX(-10deg); }
+  100% { transform: skewX(10deg); }
+}
+
+@keyframes legSwingRight {
+  0% { transform: skewX(10deg); }
+  100% { transform: skewX(-10deg); }
+}
+
+/* Jumping Animation */
+.player.jumping .player-arm {
+  transform: rotate(-30deg);
+}
+
+.player.jumping .player-legs {
+  transform: translateX(-50%) scaleY(0.8);
+}
+
+.player.jumping .player-body {
+  transform: translateX(-50%) scaleY(1.1);
+}
+

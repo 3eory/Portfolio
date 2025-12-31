@@ -1,0 +1,134 @@
+.platform {
+  position: absolute;
+  image-rendering: pixelated;
+}
+
+/* Ground Platform */
+.platform-ground {
+  background: linear-gradient(180deg, 
+    #4a3f6b 0%, 
+    #3d2b5a 20%, 
+    #2d1b4a 40%,
+    #1a0a2e 100%
+  );
+  box-shadow: 
+    inset 0 4px 0 #5a4f7b,
+    inset 0 -4px 0 #0a001e;
+}
+
+.platform-ground::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(
+    90deg,
+    #6b5a8b 0px,
+    #6b5a8b 16px,
+    #5a4a7a 16px,
+    #5a4a7a 32px
+  );
+}
+
+.platform-ground::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(180deg, 
+    rgba(0,0,0,0.3) 0%, 
+    transparent 100%
+  );
+}
+
+/* Floating Platforms */
+.platform-floating {
+  background: linear-gradient(180deg, 
+    #5a4a8a 0%, 
+    #4a3a7a 50%, 
+    #3a2a6a 100%
+  );
+  border-radius: 4px;
+  box-shadow: 
+    0 4px 0 #2a1a5a,
+    0 8px 0 #1a0a4a,
+    inset 0 2px 0 rgba(255,255,255,0.2);
+}
+
+.platform-floating .platform-surface {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(180deg, 
+    #7a6aaa 0%, 
+    #6a5a9a 100%
+  );
+  border-radius: 4px 4px 0 0;
+}
+
+.platform-floating .platform-edge {
+  position: absolute;
+  top: 0;
+  width: 8px;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.platform-floating .platform-edge.left {
+  left: 0;
+  background: linear-gradient(90deg, 
+    rgba(255,255,255,0.1) 0%, 
+    transparent 100%
+  );
+}
+
+.platform-floating .platform-edge.right {
+  right: 0;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(0,0,0,0.2) 100%
+  );
+}
+
+.platform-floating .platform-underside {
+  position: absolute;
+  bottom: -4px;
+  left: 4px;
+  right: 4px;
+  height: 4px;
+  background: #1a0a3a;
+  border-radius: 0 0 2px 2px;
+}
+
+.platform-floating .platform-glow {
+  position: absolute;
+  bottom: -12px;
+  left: 10%;
+  right: 10%;
+  height: 8px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(138, 100, 200, 0.3) 0%,
+    transparent 70%
+  );
+  filter: blur(4px);
+}
+
+/* Normal platforms (fallback) */
+.platform-normal {
+  background: linear-gradient(180deg, 
+    #5a4a8a 0%, 
+    #4a3a7a 100%
+  );
+  border-radius: 2px;
+  box-shadow: 
+    0 4px 0 #2a1a5a,
+    inset 0 2px 0 rgba(255,255,255,0.15);
+}
+

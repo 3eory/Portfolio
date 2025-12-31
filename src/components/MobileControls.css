@@ -1,0 +1,79 @@
+.mobile-controls {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 20px;
+  z-index: 600;
+  pointer-events: none;
+}
+
+.mobile-dpad {
+  display: flex;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.mobile-btn {
+  width: 70px;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 3px solid #5a4a8a;
+  border-radius: 50%;
+  color: #fff;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 20px;
+  cursor: pointer;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition: all 0.1s ease;
+}
+
+.mobile-btn:active {
+  background: rgba(90, 74, 138, 0.8);
+  border-color: #b24aff;
+  transform: scale(0.95);
+}
+
+.mobile-btn.jump {
+  width: 90px;
+  height: 90px;
+  font-size: 10px;
+  background: rgba(255, 215, 0, 0.2);
+  border-color: #ffd700;
+}
+
+.mobile-btn.jump:active {
+  background: rgba(255, 215, 0, 0.5);
+}
+
+/* Hide on larger screens */
+@media (min-width: 1024px) {
+  .mobile-controls {
+    display: none;
+  }
+}
+
+/* Adjust for smaller phones */
+@media (max-width: 400px) {
+  .mobile-btn {
+    width: 60px;
+    height: 60px;
+    font-size: 16px;
+  }
+  
+  .mobile-btn.jump {
+    width: 75px;
+    height: 75px;
+    font-size: 8px;
+  }
+}
+

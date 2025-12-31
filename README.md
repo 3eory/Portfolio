@@ -1,4 +1,4 @@
-# Billy Gold - Portfolio Quest 🎮
+# Billy Gold - Portfolio
 
 An interactive 2D platformer portfolio website showcasing my resume and professional experience. Navigate through the game world, jump on platforms, and enter doors to discover different sections of my background!
 

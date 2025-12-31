@@ -2,10 +2,6 @@
 
 An interactive 2D platformer portfolio website showcasing my resume and professional experience. Navigate through the game world, jump on platforms, and enter doors to discover different sections of my background!
 
-![Portfolio Quest](https://img.shields.io/badge/Portfolio-Quest-gold?style=for-the-badge)
-![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript)
-![Vite](https://img.shields.io/badge/Vite-7-646cff?style=for-the-badge&logo=vite)
 
 ## 🎯 Features
 
@@ -46,8 +42,8 @@ An interactive 2D platformer portfolio website showcasing my resume and professi
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/3eory/Portfolio.git
+cd Portfolio
 
 # Install dependencies
 npm install
@@ -167,17 +163,9 @@ The color scheme is defined in `src/index.css` with CSS variables:
 - **Vite** - Build tool and dev server
 - **CSS3** - Styling with custom properties and animations
 
-## 📄 License
-
-MIT License - feel free to use this as inspiration for your own portfolio!
-
 ## 👤 Author
 
 **Billy Gold**
 
 - Email: BillyGold1703@gmail.com
 - LinkedIn: [linkedin.com/in/Billy-Goldd](https://linkedin.com/in/Billy-Goldd/)
-
----
-
-_Built with ❤️ and a lot of pixel art inspiration_

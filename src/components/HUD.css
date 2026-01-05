@@ -20,7 +20,7 @@
   font-size: 20px;
   color: #ffd700;
   margin: 0;
-  text-shadow: 
+  text-shadow:
     0 0 10px rgba(255, 215, 0, 0.8),
     4px 4px 0 #1a0a2e;
   animation: titleGlow 2s ease-in-out infinite alternate;
@@ -35,8 +35,13 @@
 }
 
 @keyframes titleGlow {
-  0% { text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 4px 4px 0 #1a0a2e; }
-  100% { text-shadow: 0 0 20px rgba(255, 215, 0, 1), 4px 4px 0 #1a0a2e, 0 0 40px rgba(255, 215, 0, 0.4); }
+  0% {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 4px 4px 0 #1a0a2e;
+  }
+
+  100% {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 1), 4px 4px 0 #1a0a2e, 0 0 40px rgba(255, 215, 0, 0.4);
+  }
 }
 
 /* Controls */
@@ -83,7 +88,7 @@
   font-family: 'Press Start 2P', monospace;
   font-size: 10px;
   color: #333;
-  box-shadow: 
+  box-shadow:
     0 4px 0 #999,
     0 5px 0 #666;
 }
@@ -152,26 +157,25 @@
   .hud-title h1 {
     font-size: 14px;
   }
-  
+
   .hud-title p {
     font-size: 8px;
   }
-  
+
   .hud-controls {
     flex-wrap: wrap;
     justify-content: center;
     gap: 16px;
     padding: 12px 16px;
   }
-  
+
   .key {
     min-width: 28px;
     height: 28px;
     font-size: 8px;
   }
-  
+
   .control-label {
     font-size: 6px;
   }
 }
-

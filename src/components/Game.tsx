@@ -1,4 +1,4 @@
-import React, { useState, useCallback, useRef, useEffect } from 'react';
+import React, { useState, useCallback, useRef, useMemo } from 'react';
 import { Player } from './Player';
 import { Platform } from './Platform';
 import { Door } from './Door';
@@ -36,7 +36,6 @@ export const Game: React.FC = () => {
     isWalking: false,
   });
   
-  const [nearbyDoor, setNearbyDoor] = useState<DoorType | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [currentSection, setCurrentSection] = useState<ResumeSection | null>(null);
   
@@ -167,14 +166,15 @@ export const Game: React.FC = () => {
       };
     });
     
-    // Check door proximity
-    const door = checkDoorProximity(player.position.x, player.position.y);
-    setNearbyDoor(door);
-    
-  }, [keys, showModal, checkPlatformCollision, checkDoorProximity]);
+  }, [keys, showModal, checkPlatformCollision]);
   
-  // Handle door interaction
-  useEffect(() => {
+  // Derive nearbyDoor from player position (no state needed)
+  const nearbyDoor = useMemo(() => {
+    return checkDoorProximity(player.position.x, player.position.y);
+  }, [player.position.x, player.position.y, checkDoorProximity]);
+  
+  // Handle door interaction via callback
+  const handleInteraction = useCallback(() => {
     if (keys.interact && !prevInteractRef.current && nearbyDoor && !showModal) {
       setCurrentSection(nearbyDoor.section);
       setShowModal(true);
@@ -182,7 +182,9 @@ export const Game: React.FC = () => {
     prevInteractRef.current = keys.interact;
   }, [keys.interact, nearbyDoor, showModal]);
   
+  // Run game loops
   useGameLoop(gameUpdate);
+  useGameLoop(handleInteraction);
   
   const handleDoorEnter = (door: DoorType) => {
     setCurrentSection(door.section);

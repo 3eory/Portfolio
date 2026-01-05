@@ -37,7 +37,7 @@ export const resumeData: Record<ResumeSection, ResumeContent> = {
           '📞 (201) 419-1031',
           '📧 BillyGold1703@gmail.com',
           '🔗 linkedin.com/in/Billy-Goldd/',
-          '💻 github.com/BillyGold'
+          '💻 github.com/3eory'
         ]
       },
       {

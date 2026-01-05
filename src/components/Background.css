@@ -28,21 +28,18 @@
   bottom: 100px;
   width: 400px;
   height: 250px;
-  background: linear-gradient(180deg, 
-    #1a0a2e 0%, 
-    #2a1a4e 100%
-  );
-  clip-path: polygon(
-    0% 100%,
-    10% 60%,
-    25% 30%,
-    40% 50%,
-    50% 20%,
-    60% 40%,
-    75% 10%,
-    90% 45%,
-    100% 100%
-  );
+  background: linear-gradient(180deg,
+      #1a0a2e 0%,
+      #2a1a4e 100%);
+  clip-path: polygon(0% 100%,
+      10% 60%,
+      25% 30%,
+      40% 50%,
+      50% 20%,
+      60% 40%,
+      75% 10%,
+      90% 45%,
+      100% 100%);
   opacity: 0.6;
 }
 
@@ -53,10 +50,9 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(180deg, 
-    rgba(178, 74, 255, 0.1) 0%, 
-    transparent 50%
-  );
+  background: linear-gradient(180deg,
+      rgba(178, 74, 255, 0.1) 0%,
+      transparent 50%);
   clip-path: inherit;
 }
 
@@ -70,19 +66,16 @@
   bottom: 100px;
   width: 300px;
   height: 180px;
-  background: linear-gradient(180deg, 
-    #2a1a4e 0%, 
-    #3a2a5e 100%
-  );
-  clip-path: polygon(
-    0% 100%,
-    15% 50%,
-    35% 20%,
-    55% 40%,
-    70% 15%,
-    85% 35%,
-    100% 100%
-  );
+  background: linear-gradient(180deg,
+      #2a1a4e 0%,
+      #3a2a5e 100%);
+  clip-path: polygon(0% 100%,
+      15% 50%,
+      35% 20%,
+      55% 40%,
+      70% 15%,
+      85% 35%,
+      100% 100%);
   opacity: 0.7;
 }
 
@@ -96,17 +89,14 @@
   bottom: 100px;
   width: 200px;
   height: 120px;
-  background: linear-gradient(180deg, 
-    #3a2a5e 0%, 
-    #4a3a6e 100%
-  );
-  clip-path: polygon(
-    0% 100%,
-    20% 60%,
-    50% 30%,
-    80% 55%,
-    100% 100%
-  );
+  background: linear-gradient(180deg,
+      #3a2a5e 0%,
+      #4a3a6e 100%);
+  clip-path: polygon(0% 100%,
+      20% 60%,
+      50% 30%,
+      80% 55%,
+      100% 100%);
   opacity: 0.8;
 }
 
@@ -121,13 +111,12 @@
 .moon {
   width: 80px;
   height: 80px;
-  background: radial-gradient(circle at 30% 30%, 
-    #fff 0%, 
-    #e8d5ff 40%, 
-    #b8a0d0 100%
-  );
+  background: radial-gradient(circle at 30% 30%,
+      #fff 0%,
+      #e8d5ff 40%,
+      #b8a0d0 100%);
   border-radius: 50%;
-  box-shadow: 
+  box-shadow:
     inset -10px -10px 20px rgba(0, 0, 0, 0.2),
     0 0 40px rgba(178, 74, 255, 0.5);
 }
@@ -161,10 +150,9 @@
   transform: translate(-50%, -50%);
   width: 150px;
   height: 150px;
-  background: radial-gradient(circle, 
-    rgba(178, 74, 255, 0.2) 0%, 
-    transparent 70%
-  );
+  background: radial-gradient(circle,
+      rgba(178, 74, 255, 0.2) 0%,
+      transparent 70%);
 }
 
 /* Responsive */
@@ -173,15 +161,14 @@
     width: 50px;
     height: 50px;
   }
-  
+
   .moon-glow {
     width: 100px;
     height: 100px;
   }
-  
+
   .celestial-body {
     top: 40px;
     right: 10%;
   }
 }
-
